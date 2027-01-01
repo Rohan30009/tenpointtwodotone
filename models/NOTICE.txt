@@ -1,0 +1,7 @@
+Third-party software and model used by the Parishram Assistant.
+
+all-MiniLM-L6-v2 (model; ONNX q8 build "Xenova/all-MiniLM-L6-v2"), Apache License 2.0.
+  Original: sentence-transformers/all-MiniLM-L6-v2. Revision and checksums: manifest.json.
+@huggingface/transformers 4.3.2, @huggingface/tokenizers, Apache License 2.0.
+ONNX Runtime Web (Microsoft), MIT License.
+Licence texts: https://www.apache.org/licenses/LICENSE-2.0 and https://opensource.org/license/mit

@@ -1,0 +1,96 @@
+/* Academic layer: category pills, pins, card tabs, practice. Colour is always paired with an icon or a word. */
+.themes,.map-note,.leaflet-control.legend{display:none!important}
+.cats{display:flex;gap:6px;overflow-x:auto;padding:7px 20px;background:#fff;border-bottom:1px solid #dce7e0;flex:none}
+.cats[hidden]{display:none}
+.cats button{display:flex;gap:6px;align-items:center;white-space:nowrap;border:1px solid #cfdcd4;background:#fff;color:#21493d;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;min-height:40px}
+.cats.sub button{font-size:12px;min-height:34px;padding:5px 12px}
+.cats button[aria-pressed=true]{background:#14574a;border-color:#14574a;color:#fff}
+.ic{width:16px;height:16px;fill:currentColor;flex:none}
+.pin-wrap{background:none;border:0}
+.pin{width:30px;height:30px;border-radius:50%;background:#fff;color:var(--c);border:2px solid var(--c);display:grid;place-items:center;box-shadow:0 1px 6px #0004;font-size:14px}
+.pin b{font-size:14px}
+.pin.on{background:var(--c);color:#fff;border-color:#fff;outline:3px solid #e08a00}
+.pin.done{box-shadow:0 0 0 3px #fff,0 0 0 6px #14824f}
+.pin-label{position:absolute;left:33px;top:6px;white-space:nowrap;background:#ffffffe8;border-radius:5px;padding:1px 6px;font-size:11.5px;font-weight:700;color:#12332b;box-shadow:0 1px 3px #0002;pointer-events:none}
+.leaflet-marker-icon.pin-wrap:focus-visible .pin{outline:3px solid #e08a00}
+.place-label{background:none;border:0;pointer-events:none}
+.place-label span{position:absolute;transform:translate(-50%,-50%);white-space:nowrap}
+.place-label.state span{font:700 11px/1 Inter,system-ui,sans-serif;letter-spacing:1.5px;color:#4d5f58;text-shadow:0 0 3px #fff,0 0 3px #fff}
+.place-label.river span{font:italic 700 12.5px/1 Inter,system-ui,sans-serif;color:#0d4f86;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff}
+/* One compact legend, closed until asked for. */
+.atlas-legend{position:absolute;z-index:610;right:10px;bottom:28px;background:#fffffff2;border:1px solid #d7e4da;border-radius:10px;font-size:12px;color:#214c3d;max-height:calc(100% - 90px);overflow:auto}
+.atlas-legend summary{cursor:pointer;padding:9px 13px;font-weight:750}
+.atlas-legend ul{list-style:none;margin:0;padding:0 13px 10px;display:grid;gap:6px}
+.atlas-legend li{display:flex;gap:8px;align-items:center}
+.mini-pin{width:20px;height:20px;border-width:1.5px}.mini-pin .ic{width:11px;height:11px}
+.swatch{display:inline-block;width:20px;height:0;vertical-align:middle}
+.layers-toggle{display:block;position:absolute;z-index:620;top:10px;right:10px;border:1px solid #d7e4da;background:#fff;border-radius:9px;padding:9px 13px;font-size:12px;font-weight:700;color:#214c3d;min-height:40px}
+#layerDock{display:none;top:56px;right:10px;max-height:calc(100% - 70px)}
+.map-wrap.layers-open #layerDock{display:grid}
+/* Panel */
+main{grid-template-columns:minmax(0,1fr) minmax(360px,31%)}
+#panel p{line-height:1.65}
+.badges .pill{margin:2px 5px 2px 0}.pill.ring{border:2px solid #14824f}
+.stat{flex:1}.stat.wide{flex:2 1 100%}.stat b{font-size:13px;font-weight:700;display:block}
+.tabs{display:flex;gap:2px;border-bottom:2px solid #dce7e0;margin:14px 0 4px}
+.tabs button{flex:1;border:0;background:none;padding:10px 6px;min-height:42px;font-weight:750;font-size:13px;color:#587166;border-bottom:3px solid transparent;margin-bottom:-2px}
+.tabs button[aria-selected=true]{color:#0f4a3f;border-bottom-color:#14624f;background:#eef6f0;border-radius:8px 8px 0 0}
+.card h3 small{font-weight:500;color:#6a7f74;font-size:11px}
+.card.context{background:#eaf5ee;border-color:#c9e1d0}
+.trapcard{border:1px solid #eadfbe;border-left:5px solid #c98a1b;background:#fff8e9;color:#5d4710;border-radius:9px;padding:10px 13px;margin-top:12px;font-size:13px}
+.trapcard p{margin:4px 0 0}
+.card.right{border-color:#9ccbab}.card.wrongcard{border-color:#dda0a0;background:#fff6f6}
+.card.right h3{color:#1c6b3c}.card.wrongcard h3{color:#96342b}
+.chip em{font-weight:500;font-style:normal;color:#7a6a3a}
+.chip[aria-pressed=true]{background:#14574a;color:#fff;border-color:#14574a}
+.chip[aria-pressed=true] em{color:#e9ddb4}
+.actions .btn{margin-top:0;min-height:40px}
+.legacy{margin-top:16px;border-top:1px solid #e0e9e3;padding-top:4px}
+.feature-button .ic{float:left;margin:2px 9px 0 0;color:#2b6650}
+.steps{counter-reset:s;list-style:none;padding:0;margin:8px 0;display:grid;gap:18px}
+.steps li{counter-increment:s;position:relative;border:1px solid #cfe0d5;background:#fff;border-radius:9px;padding:9px 11px 9px 38px;font-size:12.5px}
+.steps li::before{content:counter(s);position:absolute;left:10px;top:8px;width:19px;height:19px;border-radius:50%;background:#14624f;color:#fff;font:700 11px/19px Inter,system-ui;text-align:center}
+.steps li+li::after{content:"↓";position:absolute;left:50%;top:-19px;color:#14624f;font-weight:800}
+.journey-strip{display:flex;flex-wrap:wrap;gap:16px;list-style:none;padding:0;margin:6px 0}
+.journey-strip li{position:relative;font-size:12px}.journey-strip small{display:block;color:#647b71}.journey-strip li+li::before{content:"→";position:absolute;left:-13px;top:2px}
+.mini{width:100%;height:auto;background:#eef4ef;border-radius:10px;margin:6px 0}
+.mini .land{fill:#dcebd9;stroke:#0f4a3f;stroke-width:1}.mini .rv{fill:none;stroke:#1b79bd;stroke-width:2.2}.mini circle{stroke:#fff;stroke-width:1.5}.mini text{font:700 9px Inter,system-ui;fill:#fff}
+.keyed{padding-left:20px;margin:8px 0}.keyed li{margin:5px 0}
+h3.group{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#568576;margin:16px 0 0}
+.modes{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.order{list-style:none;padding:0;display:grid;gap:8px}
+.order li{display:flex;align-items:center;gap:9px;border:1px solid #d6e5db;border-radius:9px;padding:8px 10px;background:#fff;font-size:13px;color:#1f3b32;cursor:grab}
+.order li.correct,.match.correct{background:#e0f5e6;border-color:#56a36b;color:#1c2b24}.order li.wrong,.match.wrong{background:#ffeaea;border-color:#d98585;color:#1c2b24}
+.order .letter{width:24px;height:24px;border-radius:50%;background:#14574a;color:#fff;display:grid;place-items:center;font-weight:800;font-size:12px}
+.moves{margin-left:auto;display:flex;gap:4px}.moves button{width:36px;height:36px;border:1px solid #cfdcd4;border-radius:8px;background:#f4f9f5}.moves button:disabled{opacity:.35}
+.match{display:grid;gap:6px;border:1px solid #d6e5db;border-radius:9px;padding:10px;margin:9px 0;font-size:13px}
+.match select,.pickers select{width:100%;min-height:40px;border:1px solid #cfdcd4;border-radius:8px;padding:8px;background:#fff;color:#1f3b32}
+.pickers{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0;font-size:12px;font-weight:700}
+.toggle{display:inline-flex;gap:7px;align-items:center;font-size:12px;min-height:40px}
+table.cmp th[scope=row]{white-space:normal;text-align:left;padding:7px 9px;border-top:1px solid #edf2ee}
+table.cmp td{min-width:130px}
+.slider{display:flex;gap:10px;align-items:center;font-size:13px}.slider input{flex:1}
+.unavail{font-size:12.5px;color:#7a5a12;background:#fff8e9;border-radius:8px;padding:8px 10px;margin-top:10px!important}
+footer{align-items:center;gap:16px}
+#mastery{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:12px;color:#21493d}
+.meter{width:170px;height:8px;border-radius:99px;background:#dfe9e2;overflow:hidden}.meter i{display:block;height:100%;background:#14824f}
+dialog{max-width:560px;border:1px solid #cfdcd4;border-radius:14px;padding:20px;font-size:13.5px;line-height:1.6}
+dialog::backdrop{background:#0a201b80}
+#panel button:focus-visible,.cats button:focus-visible,.layers-toggle:focus-visible{outline:3px solid #e08a00;outline-offset:2px}
+@media(max-width:850px){
+ .cats{padding:6px 9px}
+ main{display:flex}
+ footer{display:flex;padding:10px 12px}
+ .atlas-legend{bottom:22px}
+ .pin{width:26px;height:26px}.pin-label{left:28px;font-size:10.5px}
+ .place-label.state{display:none}
+ #panel{padding:16px 14px}
+ body[data-view=test] #map,body[data-view=test] .map-wrap{height:45vh;min-height:300px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+:root:not([data-theme='adaptive']) .cats,:root:not([data-theme='adaptive']) .atlas-legend,:root:not([data-theme='adaptive']) .layers-toggle,:root:not([data-theme='adaptive']) dialog{background:var(--surface);color:var(--ink);border-color:var(--line)}
+:root:not([data-theme='adaptive']) .cats button:not([aria-pressed=true]),:root:not([data-theme='adaptive']) .steps li,:root:not([data-theme='adaptive']) .order li:not(.correct):not(.wrong),:root:not([data-theme='adaptive']) .card.context,:root:not([data-theme='adaptive']) .chip:not([aria-pressed=true]),:root:not([data-theme='adaptive']) .match select,:root:not([data-theme='adaptive']) .pickers select,:root:not([data-theme='adaptive']) .moves button,:root:not([data-theme='adaptive']) table.data th{background:var(--raised);color:var(--ink);border-color:var(--line)}
+:root:not([data-theme='adaptive']) .cats button[aria-pressed=true],:root:not([data-theme='adaptive']) .chip[aria-pressed=true]{background:var(--action);color:var(--action-text);border-color:var(--action)}
+:root:not([data-theme='adaptive']) .tabs button,:root:not([data-theme='adaptive']) #mastery,:root:not([data-theme='adaptive']) table.data th button{color:var(--ink);background:none}
+:root:not([data-theme='adaptive']) .tabs button[aria-selected=true]{background:var(--raised);border-bottom-color:var(--action)}
+:root:not([data-theme='adaptive']) .card.wrongcard{background:var(--raised)}

@@ -1,0 +1,41 @@
+.themes{display:flex;gap:6px;overflow-x:auto;padding:7px 20px;background:#fff;border-bottom:1px solid #dce7e0}
+.themes button{white-space:nowrap;border:1px solid #cfdcd4;background:#fff;color:#2b5447;border-radius:999px;padding:7px 13px;font-size:12px;font-weight:700;min-height:34px}
+.themes button[aria-pressed=true]{background:#165849;border-color:#165849;color:#fff}
+body{display:flex;flex-direction:column;min-height:100vh}
+main{flex:1;height:auto;min-height:500px}
+@media(min-width:851px){body{height:100vh}main{min-height:0;grid-template-rows:minmax(0,1fr)}body.study-wide main{grid-template-columns:minmax(300px,1fr) minmax(420px,56%)}}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.stat{border:1px solid #dce8df;border-radius:10px;padding:8px 11px;min-width:96px}.stat span{display:block;font-size:11px;color:#647b71}.stat b{font-size:14px}
+.trap{background:#fff8e9;border:1px solid #eadfbe;color:#6d5418;border-radius:8px;padding:9px 11px;font-size:12px;line-height:1.6;margin-top:10px}
+.more{border:1px solid #e0e9e3;border-radius:11px;margin-top:10px;background:#fbfdfb}.more>summary{cursor:pointer;padding:12px 14px;font-weight:750;font-size:13px}.more>div{padding:0 14px 12px}.more p{font-size:12.5px;line-height:1.7;color:#3e5c50}
+.chips{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:10px}
+.chip{border:1px solid #cfe0d5;background:#eef6f0;color:#1f5542;border-radius:999px;padding:8px 12px;font-size:12px;font-weight:700;min-height:36px;text-align:left}.chip:disabled{opacity:.45;cursor:default}
+.src{display:inline-block;font-size:11px;color:#6a7f74;margin-top:4px}
+.sheet-close{display:none}
+.reftable{margin-top:18px}.reftable h4{margin:0 0 7px;font-size:14px}
+.tablewrap{overflow:auto;max-height:360px;border:1px solid #e0e9e3;border-radius:9px}
+table.data{border-collapse:collapse;width:100%;font-size:12px}table.data th{position:sticky;top:0;background:#eef4f0;text-align:left;padding:0;white-space:nowrap}
+table.data th button{border:0;background:none;font-weight:750;padding:8px 9px;color:#20483a;font-size:12px}table.data th[aria-sort=ascending] button::after{content:" ▲"}table.data th[aria-sort=descending] button::after{content:" ▼"}
+table.data td{padding:7px 9px;border-top:1px solid #edf2ee;vertical-align:top}table.data td.n{text-align:right;font-variant-numeric:tabular-nums}table.data tr.mark td{background:#fff6de}.na{color:#9aa9a1}
+.bars{margin-bottom:10px}.barrow{display:grid;grid-template-columns:58px 1fr 60px;gap:8px;align-items:center;font-size:12px;margin:5px 0}.barrow b{text-align:right}.bar{display:flex;height:14px;background:#f1f4f2;border-radius:4px;overflow:hidden}.bar i{display:block;height:100%}
+.key{display:flex;flex-wrap:wrap;gap:10px;font-size:11px}.key i{display:inline-block;width:9px;height:9px;margin-right:5px;border-radius:2px}
+.flash{border-top:1px solid #e6eee8;padding:8px 0;font-size:12.5px}.flash summary{cursor:pointer;font-weight:650}
+#panel button:focus-visible,.themes button:focus-visible,summary:focus-visible,.tablewrap:focus-visible{outline:3px solid #e08a00;outline-offset:2px}
+@media(max-width:850px){
+ body{display:block}main{display:flex}.themes{padding:7px 9px}
+ #layerDock{max-height:40vh}
+ body.has-profile #map,body.has-profile .map-wrap{height:42vh;min-height:280px}
+ body.has-profile #panel{border-top:1px solid #d5e2da;border-radius:18px 18px 0 0;margin-top:-14px;position:relative;z-index:700;box-shadow:0 -6px 20px #17372b25}
+ body.has-profile .sheet-close{display:block;margin:-6px auto 8px;border:0;background:#eef3f0;border-radius:999px;padding:8px 18px;font-weight:700;color:#2b5447;min-height:36px}
+ body.study-wide #map,body.study-wide .map-wrap{height:32vh;min-height:220px}
+ .tablewrap{max-height:70vh}
+}
+#layerDock{max-height:max(140px,calc(100% - 250px))}
+.layers-toggle{display:none}
+@media(max-width:850px){
+ .legend,.eyebrow{display:none}
+ header{padding:8px 12px}header h1{font-size:17px;margin:0}
+ .layers-toggle{display:block;position:absolute;z-index:620;top:8px;right:8px;border:1px solid #d7e4da;background:#fff;border-radius:9px;padding:8px 12px;font-size:12px;font-weight:700;color:#214c3d;min-height:36px}
+ #layerDock{display:none;top:50px;max-height:calc(100% - 60px)}
+ .map-wrap.layers-open #layerDock{display:grid}
+ .map-note{display:none}
+}

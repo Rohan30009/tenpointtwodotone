@@ -1,0 +1,10 @@
+{
+  "note": "Adaptive Intelligence switches. Each is off, shadow or on. Shadow records predictions on the learner's device and changes nothing they see. Setting allowPreview to true lets one device try everything by adding ?adaptive=preview to the address. See docs/reports/adaptive-10.2/README.md before changing.",
+  "flags": {
+    "irt": "shadow",
+    "graph": "shadow",
+    "informationGain": "shadow",
+    "adaptiveRunner": "off"
+  },
+  "allowPreview": false
+}

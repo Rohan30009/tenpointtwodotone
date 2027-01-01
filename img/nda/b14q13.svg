@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="190" viewBox="0 0 240 190" font-family="serif" font-size="15">
+<rect width="240" height="190" fill="#fff"/>
+<g stroke="#222" fill="none" stroke-width="1.5"><path d="M20 160H220M212 155l8 5-8 5M120 175V15M115 23l5-8 5 8"/><path d="M30 20C55 105 100 150 205 156"/></g>
+<text x="224" y="164">x</text><text x="106" y="177">O</text>
+</svg>
